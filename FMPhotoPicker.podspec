@@ -1,4 +1,4 @@
-@version = "1.4.0-beta.1"
+@version = "1.3.0"
 
 Pod::Spec.new do |s|
   s.name          = "FMPhotoPicker"
@@ -8,7 +8,7 @@ Pod::Spec.new do |s|
   s.license       = { :type => 'MIT', :file => 'LICENSE' }
   s.author        = { "Cong Nguyen" => "congnd@outlook.com" }
   s.ios.deployment_target   = '9.0'
-  s.source        = { :git => "https://bitbucket.org/beautyfu/ios-fmphotopicker.git", :tag => s.version.to_s }
+  s.source        = { :git => "https://github.com/congnd/FMPhotoPicker.git", :tag => s.version }
   s.source_files  = 'Classes', 'FMPhotoPicker/FMPhotoPicker/source/**/*.swift'
   s.resources     = ['FMPhotoPicker/FMPhotoPicker/source/Assets.xcassets', 'FMPhotoPicker/FMPhotoPicker/source/**/*.xib']
   s.swift_version = ["4.2", "5.0"]
